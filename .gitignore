@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dataset/
+lbph_model.yml
+labels.pkl
+*.pkl
